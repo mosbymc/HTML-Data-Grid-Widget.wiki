@@ -10,22 +10,22 @@ To initialize a grid on your webpage, you must call the "create" function on the
 
 The metadata object only needs a couple of attributes in order for the grid to function on a basic level. This section of documentation will describe what is needed as a minimum for the grid to operate. The following wiki pages will cover the additional attributes such as paging and sorting.
 
-{
-    columns: {
-        Col1: {
+    {
+        columns: {
+            Col1: {
+            },
+            Col2: {
+            },
+            Col3: {
+            }
         },
-        Col2: {
-        },
-        Col3: {
-        }
-    },
-    dataSource: {
-        get: function getGridData(obj, callback){
-            $.ajax({
-                url: "http://localhost:3322/getdata",
-            }).done(function(data){
-                callback(data);
-            });
+        dataSource: {
+            get: function getGridData(obj, callback){
+                $.ajax({
+                    url: "http://localhost:3322/getdata",
+                }).done(function(data){
+                    callback(data);
+                });
+            }
         }
     }
-}
