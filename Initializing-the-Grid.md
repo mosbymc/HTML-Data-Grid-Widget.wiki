@@ -10,6 +10,8 @@ To initialize a grid on your webpage, you must call the "create" function on the
 
 The metadata object only needs a couple of attributes in order for the grid to function on a basic level. This section of documentation will describe what is needed as a minimum for the grid to operate. The following wiki pages will cover the additional attributes such as paging and sorting.
 
+Let's say you wanted a three column grid with the column names: "Col1", "Col2", and "Col3". And you wanted to preform server-side paging. This is the metadata object you'd need to send to the grid in the create function above.
+
     {
         columns: {
             Col1: {
@@ -22,10 +24,13 @@ The metadata object only needs a couple of attributes in order for the grid to f
         dataSource: {
             get: function getGridData(obj, callback){
                 $.ajax({
-                    url: "http://localhost:3322/getdata",
+                    url: "http://yourhost.com/getgriddata",
                 }).done(function(data){
                     callback(data);
                 });
             }
         }
     }
+
+The column names are used not only as the display name in the table, but also for binding you data model to each column. If you were to return an array where each model had no properties called "Col1", "Col2", or "Col3", then nothing would be bound to the grid and it would appear empty. This is true regardless of whether you are doing server-side or client-side functionality. The attributes on your data models in your data array must match exactly the names of the columns you specified to the grid in during initialization.
+
