@@ -1,2 +1,7 @@
 Welcome to the HTML-Data-Grid-Widget wiki!
 
+The HTML Data Grid is a JQuery-dependent, table-based grid. It currently supports paging, sorting, filtering, in-cell editing, reorderable columns, and sortable columns. All paging, sorting, filtering, and editing can be handled on the server or on the client by the grid itself, or your own application if you wish. In order to use the grid, you must include it in your web page. The grid uses the module pattern, so only one instance of the grid object is created, but it can support multiple grids on the same page.
+
+The grid distinguishes between server-side and client-side operations by inspecting the "datasource" property on the object passed to it during the "create" function. If the "get" attribute is present and is a function, that function is called whenever the grid is sorted, filtered, paged, page size increased/decreased, or edited and saved. Otherwise, the grid assumes you want it to handle the above operations, in which case it has built in functionality to preform them.
+
+Continue to "Initializing the Grid".
