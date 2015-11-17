@@ -34,3 +34,29 @@ Let's say you wanted a three column grid with the column names: "Col1", "Col2", 
 
 The column names are used not only as the display name in the table, but also for binding you data model to each column. If you were to return an array where each model had no properties called "Col1", "Col2", or "Col3", then nothing would be bound to the grid and it would appear empty. This is true regardless of whether you are doing server-side or client-side functionality. The attributes on your data models in your data array must match exactly the names of the columns you specified to the grid in during initialization.
 
+Client-side initialization is very similar to server-side, except rather than including a "get" attribute on the dataSource object, you include a "data" attribute that contains an array of your models to be displayed in the grid.
+
+    {
+        columns: {
+            Col1: {
+            },
+            Col2: {
+            },
+            Col3: {
+            }
+        },
+        dataSource: {
+            data: [
+                {
+                    Col1: 1,
+                    Col2: "someValue",
+                    Col3: 2
+                },
+                {
+                    Col1: 2,
+                    Col2: "someOtherValue",
+                    Col3: 1
+                }
+            ]
+        }
+    }
