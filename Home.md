@@ -1,7 +1,7 @@
 Welcome to the HTML-Data-Grid-Widget wiki!
 
 
-var gridData = {
+    var gridData = {
     sortable: true,
     reorderable: true,
     groupable: true,
@@ -38,4 +38,4 @@ var gridData = {
             });
         }
     }
-};
+    };
