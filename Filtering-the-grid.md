@@ -1,4 +1,4 @@
-To make the grid filterable on the values of a given column, add a "filterable" attribute to that column's metadata that is sent to the grid in the .create() function. Set the attribute to true. This will create the column with a small icon on the left side, that, when clicked, will open a modal where filtering options are displayed. The option available are dependent on the "type" of data in the column which is also specified in the column's metadata. If no type is given, it is assumed to be of type "string".
+To make the grid filterable on the values of a given column, add a "filterable" attribute to that column's metadata that is sent to the grid in the .create() function. Set the attribute to true. This will create the column with a small icon on the left side, that, when clicked, will open a modal where filtering options are displayed. The options available are dependent on the "type" of data in the column which is also specified in the column's metadata. If no type is given, it is assumed to be of type "string".
 
     {
         columns: {
