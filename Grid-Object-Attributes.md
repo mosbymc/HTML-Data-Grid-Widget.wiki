@@ -15,7 +15,18 @@
             },
             Col2: {
                 type: "string",
-                width: 180
+                width: 180,
+                validation: {
+                    required: true,
+                    customRules: {
+                        maxValue: function maxValue(callback) {
+                            if ($(this).val() >= 10)
+                                callback (false, "You must select a lower value.", 150);
+                            else
+                                callback(true);
+                        }
+                    }
+                }
             },
             Col3: {
                 type: "time",
