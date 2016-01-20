@@ -7,6 +7,7 @@
         pageSize: 50,
         columns: {
             Col1: {
+                title: "Column 1",
                 filterable: true,
                 editable: true,
                 width: 160,
