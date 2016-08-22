@@ -108,7 +108,8 @@ var gridData = {
         Labor: {
             type: 'number',
             //used to display the data in the cell; data is a number, 
-            //but display in string format
+            //but display in string format with ' hour(s)' appended to
+            //every cell's data
             template: '{{data}} hour(s)',
             //standard numeric format
             format: 'n2',
