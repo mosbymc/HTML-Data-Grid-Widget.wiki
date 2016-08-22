@@ -5,3 +5,5 @@ The HTML Data Grid is a JQuery-dependent, table-based grid. It currently support
 The grid distinguishes between server-side and client-side operations by inspecting the "datasource" property on the object passed to it during the "create" function. If the "get" attribute is present and is a function, that function is called whenever the grid is sorted, filtered, paged, page size increased/decreased, or edited and saved. Otherwise, the grid assumes you want it to handle the above operations, in which case it has built in functionality to preform them.
 
 **Continue to: [Initializing the Grid] (https://github.com/mosbymc/HTML-Data-Grid-Widget/wiki/Initializing-the-Grid)**
+
+**Or view the [Grid Configuration Page] (https://github.com/mosbymc/HTML-Data-Grid-Widget/wiki/Grid-Configuration)**
