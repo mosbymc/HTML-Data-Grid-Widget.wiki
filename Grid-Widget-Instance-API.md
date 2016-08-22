@@ -3,7 +3,7 @@ are exposed through whatever DOM element you used to initialize the grid widget 
 
 ````javascript
 var widget = document.getElementById('data');
-data.grid.*
+widget.grid.*
 ````
 
 Where * is the name of any API method.
