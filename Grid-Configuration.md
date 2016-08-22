@@ -29,15 +29,19 @@ var gridData = {
     //If using server-side updates, the values of the aggregates must be provided.
     aggregates: {
         Service: {
+            //Count the total number of 'Service' items
             type: "count"
         },
         Labor: {
+            //Take the average value of cells in this column
             type: "average"
         },
         Cost: {
+            //Take the max cell's value in this column
             type: "max"
         },
         Date: {
+            //no aggregate
             type: ""
         },
         Time: {
@@ -53,6 +57,7 @@ var gridData = {
             type: ""
         },
         Billed: {
+            //Display the total of all cells in this column
             type: "total"
         },
         Markup: {
