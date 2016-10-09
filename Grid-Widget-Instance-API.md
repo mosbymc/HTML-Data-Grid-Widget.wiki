@@ -6,12 +6,19 @@ var widget = document.getElementById('data');
 widget.grid.*
 ````
 
-Where * is the name of any API method.
+Where * is the name of any API method or property.
+
+### Properties ###
+ - **selected**: Gets or sets the 'selected' rows/cells in a grid
+
+**The following two properties are getters only. Note that they may be changed to methods in the future.**
+ - **activeCellData**: Returns the DOM element that is currently being edited as well as metadata about its location in the grid
+ - **selectedData**: Gets the data from the 'selected' rows/cells in a grid
+
+
+### Methods ###
 
  - **exportToExcel**: Programatically export the grid's data as an excel file
- - **activeCellData**: Returns the DOM element that is currently being edited as well as metadata about its location in the grid
- - **selected**: Gets or sets the 'selected' rows/cells in a grid
- - **selectedData**: Gets the data from the 'selected' rows/cells in a grid
  - **bindEvents**: Binds event handlers to specific events that the grid emits
  - **unbindEvents**: Unbinds an event handler from the specified event
  - **removeAllEventHandlers**: Removes all event handler bindings
