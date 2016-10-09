@@ -29,39 +29,46 @@ When the user selects the filtering values, the grid will handle filtering the d
     ...
     filters: {
         conjunct: 'or',
-	filterGroup: [
+        filterGroup: [
             {
-	        field: 'field1',
-		value: 6,
-		operation: 'gte'
-	    },
-	    {
-		field: 'field2',
-		value: '10/18/1982',
-		operation: 'gte'
+                dataType: 'number',
+                field: 'field1',
+                value: 6,
+                operation: 'gte'
             },
-	    {
-		conjunct: 'and',
-		filterGroup: [
-	            {
-		        field: 'field3',
-			value: 102423,
-			operation: 'ct'
-		    },
-		    {
-			field: 'field4',
-			value: true,
-			operation 'eq'
-		    },
-		    {
-			field: 'field5',
-			value: 'some string value',
-			operation: 'neq'
-		    }
-		]
+            {
+                dataType: 'date',
+                field: 'field2',
+                value: '10/18/1982',
+                operation: 'gte'
+            },
+            {
+                conjunct: 'and',
+                filterGroup: [
+                    {
+                        dataType: 'string'
+                        field: 'field3',
+                        value: 'a string',
+                        operation: 'ct'
+                    },
+                    {
+                        dataType: 'boolean',
+                        field: 'field4',
+                        value: true,
+                        operation 'eq'
+                    },
+                    {
+                        dataType: 'string',
+                        field: 'field5',
+                        value: 'some string value',
+                        operation: 'neq'
+                    }
+                ]
             },
         ]
     }
     ...
 }
 ````
+
+[Click here](https://github.com/mosbymc/HTML-Data-Grid-Widget/wiki/Grid-Filtering-Operations) to view the various allowable filtering operations and their JavaScript translations.
