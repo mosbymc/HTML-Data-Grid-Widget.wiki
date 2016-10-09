@@ -23,6 +23,8 @@ To make the grid filterable on the values of a given column, add a "filterable" 
 
 When the user selects the filtering values, the grid will handle filtering the data if no .get function was supplied as part of the dataSource object in the metadata passed to the grid in the createGrid function via the grid config object. In this case, the grid will filter all the data it has been given, not just a single page's data, and display the first page of filtered data from the results. If a .get function was added to the dataSource object, then it will be called, passing along the 'requestObject' with the appropriate filtering values that were selected and a callback for supplying the grid with the filtered data once it has returned from the server. This works the same as any other server-side page content update.
 
+**NOTE:** If you are using server-side paging with a JavaScript server, check out my [expression parser](https://github.com/mosbymc/ExpressionParser). It can handle both basic and advanced filter objects created by the grid and passed through the page request object.
+
 #### Example of a filter applied to the grid data when using the advanced filtering functionality. Written in pseudo-JavaScript ####
 ````javascript
 field1 >= 6 || field2 < 10/18/1982 || (field3.toLowerCase().indexOf('a string') > 0 && 
