@@ -29,7 +29,7 @@ field1 >= 6 || field2 < 10/18/1982 || (field3.toLowerCase().indexOf('a string') 
 field4 === true && field5.toLowerCase().indexOf('some string value') < 1)
 ````
 
-#### Note that more than one filter can be applied to the same grid column when using advanced filters. In addition, basic filters do not nest and all predicates are 'AND'-ed together. ####
+#### Note that more than one filter can be applied to the same grid column when using advanced filters. In addition, when using basic filters, predicates are never nested and all predicates are 'AND'-ed together. ####
 
 In the example above, this filter would be applied to every row in the grid; those that return a truthy value would be displayed in the resulting filtered grid. Below is what the '.filters' property on the page request object would look like for the pseudo-JavaScript above.
 
