@@ -53,7 +53,7 @@ var gridData = {
         filtersCount: 8
     },
 
-    //Used to for nested/drill down grids. The 'drillDown' property can be a function
+    //Used for nested/drill down grids. The 'drillDown' property can be a function
     //that returns a grid config object after retrieving the data for the drill down
     //from the server, or a just a normal grid config object. 
 
@@ -340,7 +340,7 @@ var gridData = {
           the toolbar to save their changes. If in-cell editing is not permitted, 
           then no 'put' function is required.
 
-          Client-side grids do not need this property.
+          Grids that are maintained on the client-side do not need this property.
         */
         put: function _updateGridData(req, cb) {
             $.ajax({
