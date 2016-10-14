@@ -1,0 +1,3 @@
+The grid can be configured to allow the data to be grouped by multiple columns. To utilize this option, the .groupable property at the top level of the [grid config object](https://github.com/mosbymc/HTML-Data-Grid-Widget/wiki/Grid-Configuration) must be set to true; it will default to false if not set.
+
+... more to come...
