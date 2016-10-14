@@ -5,7 +5,7 @@ The HTML Data Grid is a JQuery-dependent, table-based data grid. It currently su
 - grid.min.css
 - every image file in the /images directory
 
-The files can be placed in any directory as long as they maintain the same relative locations with each other. The directories must mimic the directory setup as build directory in this repo.
+The files can be placed in any directory as long as they maintain the same relative locations with each other. The directories must mimic the same directory setup as the build directory in this repo.
 
 The grid uses the singleton-module pattern, so only one 'instance' of the grid object is created, but it can support multiple grid widgets on the same page.
 
