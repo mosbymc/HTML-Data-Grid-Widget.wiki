@@ -1,4 +1,4 @@
-The grid can be configured to allow a user to sort the data. As with any grid page update, the sorting is handled on by the grid if no .get function is provided as a property of the .dataSource attribute of the grid's config object, or by delegated to the .get function if present.
+The grid can be configured to allow a user to sort the data. As with any grid page update, the sorting is handled by the grid if no .get function is provided as a property of the .dataSource attribute of the grid's config object, or delegated to the .get function if present. To sort the grid, a user click's a header column. The first time a header column is clicked, the grid data will be sorted in ascending order. Clicking the same header column a second time will sort the data in descending order. Finally, if the header column is clicked a third time, the data will no longer be sorted by that column.
 
 There are two ways to allow for sortable grid data:
 
