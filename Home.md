@@ -4,6 +4,7 @@ The HTML Data Grid is a JQuery-dependent, table-based data grid. It currently su
 - grid.js or grid.min.js
 - grid.min.css
 - every image file in the /images directory
+- jQuery 1.7 or higher
 
 The files can be placed in any directory as long as they maintain the same relative locations with each other. The directories must mimic the same directory setup as the build directory in this repo.
 
