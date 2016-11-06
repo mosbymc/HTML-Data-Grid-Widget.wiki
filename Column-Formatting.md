@@ -24,22 +24,27 @@ All number formats will round the decimals to the nearest decimal place specifie
 Custom number formats are created by specifying one or more of the following:
 
 1. 0 - Will replace the '0' in the format with the corresponding digit in the number if one exists, otherwise a zero is placed in that digit's location
- - '000' - 12345.678 = 345
+ - '000' - 12345.678 = 12345
  - '000000 - 123.867 = 000123
 
 2. \#\ - Will replace the '#' in the format with the corresponding digit in the number if one exists, otherwise no digit appears in the formatted number in that digit's location
- - '###' - 12345.678 = 345
+ - '###' - 12345.678 = 12345
  - '######' - 123.867 = 123
 
 3. . - Will determine the location of the decimal separator in the formatted number
- - '000.000' - 12345.678 = 345.678
+ - '000.000' - 12345.678 = 12345.678
 
 4. , - Will insert commas separators between each group of three digits
  - '00,000.##' - 12345.678 = 12,345.68
 
 
-# Date (...to be continued...)
+# Date
+### Custom Date Formats
+**NOTE:** The custom date formats that the grid currently supports, must have two characters for the day and month, and four characters for the year. More date formatting support to come.
 
+1. 'mm/dd/yyyy' - Oct. 10, 1982 = 10/18/1982
+2. 'dd/mm/yyyy' - Oct. 10, 1982 = 18/10/1982
+3. 'yyyy/mm/dd' - Oct. 10, 1982 = 1982/10/18
 
 
 
